@@ -1,0 +1,23 @@
+@import "tailwindcss";
+
+body {
+  background: linear-gradient(to right, #1e3c72, #2a5298) !important;
+  color: #f1f5f9;
+  font-family: "Inter", sans-serif;
+}
+
+.card {
+  @apply bg-gray-900 rounded-xl shadow-lg overflow-hidden hover:scale-105 transition-transform duration-300;
+}
+
+.card img {
+  @apply w-full h-40 object-cover;
+}
+
+.card-content {
+  @apply p-4;
+}
+
+.btn {
+  @apply px-6 py-2 bg-blue-600 hover:bg-blue-700 rounded-lg text-white font-semibold transition-colors;
+}
